@@ -1,0 +1,887 @@
+DEBUG - 2025-10-01 04:11:27 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+CRITICAL - 2025-10-01 04:11:27 --> ErrorException: Undefined variable $current
+[Method: GET, Route: pages]
+in APPPATH\Views\layout\home.php on line 44.
+ 1 APPPATH\Views\layout\home.php(44): CodeIgniter\Debug\Exceptions->errorHandler(2, 'Undefined variable $current', 'C:\\xampp\\htdocs\\240102006\\app\\Views\\layout\\home.php', 44)
+ 2 SYSTEMPATH\View\View.php(226): include('C:\\xampp\\htdocs\\240102006\\app\\Views\\layout\\home.php')
+ 3 SYSTEMPATH\View\View.php(229): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 4 SYSTEMPATH\Common.php(1167): CodeIgniter\View\View->render('layout/home', [], true)
+ 5 APPPATH\Controllers\pages.php(10): view('layout/home')
+ 6 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\pages->index()
+ 7 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\pages))
+ 8 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 9 SYSTEMPATH\Boot.php(363): CodeIgniter\CodeIgniter->run()
+10 SYSTEMPATH\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+11 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+12 SYSTEMPATH\rewrite.php(44): require_once('C:\\xampp\\htdocs\\240102006\\public\\index.php')
+DEBUG - 2025-10-01 04:27:23 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+CRITICAL - 2025-10-01 04:27:23 --> ErrorException: Undefined variable $current
+[Method: GET, Route: pages]
+in APPPATH\Views\layout\home.php on line 44.
+ 1 APPPATH\Views\layout\home.php(44): CodeIgniter\Debug\Exceptions->errorHandler(2, 'Undefined variable $current', 'C:\\xampp\\htdocs\\240102006\\app\\Views\\layout\\home.php', 44)
+ 2 SYSTEMPATH\View\View.php(226): include('C:\\xampp\\htdocs\\240102006\\app\\Views\\layout\\home.php')
+ 3 SYSTEMPATH\View\View.php(229): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 4 SYSTEMPATH\Common.php(1167): CodeIgniter\View\View->render('layout/home', [], true)
+ 5 APPPATH\Controllers\pages.php(10): view('layout/home')
+ 6 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\pages->index()
+ 7 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\pages))
+ 8 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 9 SYSTEMPATH\Boot.php(363): CodeIgniter\CodeIgniter->run()
+10 SYSTEMPATH\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+11 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+12 SYSTEMPATH\rewrite.php(44): require_once('C:\\xampp\\htdocs\\240102006\\public\\index.php')
+CRITICAL - 2025-10-01 06:18:19 --> CodeIgniter\View\Exceptions\ViewException: Invalid file: "neraca/index.php"
+[Method: GET, Route: neraca]
+in SYSTEMPATH\Exceptions\FrameworkException.php on line 39.
+ 1 SYSTEMPATH\View\View.php(214): CodeIgniter\Exceptions\FrameworkException::forInvalidFile('neraca/index.php')
+ 2 SYSTEMPATH\Common.php(1167): CodeIgniter\View\View->render('neraca/index', [], true)
+ 3 APPPATH\Controllers\neraca.php(23): view('neraca/index', [...])
+ 4 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\Neraca->index()
+ 5 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Neraca))
+ 6 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 7 SYSTEMPATH\Boot.php(363): CodeIgniter\CodeIgniter->run()
+ 8 SYSTEMPATH\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+ 9 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+10 SYSTEMPATH\rewrite.php(44): require_once('C:\\xampp\\htdocs\\240102006\\public\\index.php')
+CRITICAL - 2025-10-01 06:18:48 --> CodeIgniter\View\Exceptions\ViewException: Invalid file: "neraca/index.php"
+[Method: GET, Route: neraca]
+in SYSTEMPATH\Exceptions\FrameworkException.php on line 39.
+ 1 SYSTEMPATH\View\View.php(214): CodeIgniter\Exceptions\FrameworkException::forInvalidFile('neraca/index.php')
+ 2 SYSTEMPATH\Common.php(1167): CodeIgniter\View\View->render('neraca/index', [], true)
+ 3 APPPATH\Controllers\neraca.php(23): view('neraca/index', [...])
+ 4 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\Neraca->index()
+ 5 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Neraca))
+ 6 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 7 SYSTEMPATH\Boot.php(363): CodeIgniter\CodeIgniter->run()
+ 8 SYSTEMPATH\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+ 9 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+10 SYSTEMPATH\rewrite.php(44): require_once('C:\\xampp\\htdocs\\240102006\\public\\index.php')
+CRITICAL - 2025-10-01 06:21:17 --> CodeIgniter\View\Exceptions\ViewException: Invalid file: "neraca/index.php"
+[Method: GET, Route: neraca]
+in SYSTEMPATH\Exceptions\FrameworkException.php on line 39.
+ 1 SYSTEMPATH\View\View.php(214): CodeIgniter\Exceptions\FrameworkException::forInvalidFile('neraca/index.php')
+ 2 SYSTEMPATH\Common.php(1167): CodeIgniter\View\View->render('neraca/index', [], true)
+ 3 APPPATH\Controllers\neraca.php(23): view('neraca/index', [...])
+ 4 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\Neraca->index()
+ 5 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Neraca))
+ 6 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 7 SYSTEMPATH\Boot.php(363): CodeIgniter\CodeIgniter->run()
+ 8 SYSTEMPATH\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+ 9 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+10 SYSTEMPATH\rewrite.php(44): require_once('C:\\xampp\\htdocs\\240102006\\public\\index.php')
+CRITICAL - 2025-10-01 06:23:16 --> CodeIgniter\View\Exceptions\ViewException: Invalid file: "neraca/index.php"
+[Method: GET, Route: neraca]
+in SYSTEMPATH\Exceptions\FrameworkException.php on line 39.
+ 1 SYSTEMPATH\View\View.php(214): CodeIgniter\Exceptions\FrameworkException::forInvalidFile('neraca/index.php')
+ 2 SYSTEMPATH\Common.php(1167): CodeIgniter\View\View->render('neraca/index', [], true)
+ 3 APPPATH\Controllers\neraca.php(23): view('neraca/index', [...])
+ 4 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\Neraca->index()
+ 5 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Neraca))
+ 6 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 7 SYSTEMPATH\Boot.php(363): CodeIgniter\CodeIgniter->run()
+ 8 SYSTEMPATH\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+ 9 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+10 SYSTEMPATH\rewrite.php(44): require_once('C:\\xampp\\htdocs\\240102006\\public\\index.php')
+CRITICAL - 2025-10-01 06:23:22 --> CodeIgniter\View\Exceptions\ViewException: Invalid file: "neraca/index.php"
+[Method: GET, Route: neraca]
+in SYSTEMPATH\Exceptions\FrameworkException.php on line 39.
+ 1 SYSTEMPATH\View\View.php(214): CodeIgniter\Exceptions\FrameworkException::forInvalidFile('neraca/index.php')
+ 2 SYSTEMPATH\Common.php(1167): CodeIgniter\View\View->render('neraca/index', [], true)
+ 3 APPPATH\Controllers\neraca.php(23): view('neraca/index', [...])
+ 4 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\Neraca->index()
+ 5 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Neraca))
+ 6 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 7 SYSTEMPATH\Boot.php(363): CodeIgniter\CodeIgniter->run()
+ 8 SYSTEMPATH\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+ 9 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+10 SYSTEMPATH\rewrite.php(44): require_once('C:\\xampp\\htdocs\\240102006\\public\\index.php')
+CRITICAL - 2025-10-01 06:24:47 --> CodeIgniter\View\Exceptions\ViewException: Invalid file: "neraca/index.php"
+[Method: GET, Route: neraca]
+in SYSTEMPATH\Exceptions\FrameworkException.php on line 39.
+ 1 SYSTEMPATH\View\View.php(214): CodeIgniter\Exceptions\FrameworkException::forInvalidFile('neraca/index.php')
+ 2 SYSTEMPATH\Common.php(1167): CodeIgniter\View\View->render('neraca/index', [], true)
+ 3 APPPATH\Controllers\neraca.php(23): view('neraca/index', [...])
+ 4 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\Neraca->index()
+ 5 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\Neraca))
+ 6 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 7 SYSTEMPATH\Boot.php(363): CodeIgniter\CodeIgniter->run()
+ 8 SYSTEMPATH\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+ 9 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+10 SYSTEMPATH\rewrite.php(44): require_once('C:\\xampp\\htdocs\\240102006\\public\\index.php')
+DEBUG - 2025-10-01 06:26:01 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+CRITICAL - 2025-10-01 06:26:01 --> ErrorException: Undefined variable $neraca
+[Method: GET, Route: pages]
+in APPPATH\Views\layout\home.php on line 36.
+ 1 APPPATH\Views\layout\home.php(36): CodeIgniter\Debug\Exceptions->errorHandler(2, 'Undefined variable $neraca', 'C:\\xampp\\htdocs\\240102006\\app\\Views\\layout\\home.php', 36)
+ 2 SYSTEMPATH\View\View.php(226): include('C:\\xampp\\htdocs\\240102006\\app\\Views\\layout\\home.php')
+ 3 SYSTEMPATH\View\View.php(229): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 4 SYSTEMPATH\Common.php(1167): CodeIgniter\View\View->render('layout/home', [], true)
+ 5 APPPATH\Controllers\pages.php(10): view('layout/home')
+ 6 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\pages->index()
+ 7 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\pages))
+ 8 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 9 SYSTEMPATH\Boot.php(363): CodeIgniter\CodeIgniter->run()
+10 SYSTEMPATH\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+11 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+12 SYSTEMPATH\rewrite.php(44): require_once('C:\\xampp\\htdocs\\240102006\\public\\index.php')
+DEBUG - 2025-10-01 06:26:16 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+CRITICAL - 2025-10-01 06:26:16 --> ErrorException: Undefined variable $Neraca
+[Method: GET, Route: pages]
+in APPPATH\Views\layout\home.php on line 36.
+ 1 APPPATH\Views\layout\home.php(36): CodeIgniter\Debug\Exceptions->errorHandler(2, 'Undefined variable $Neraca', 'C:\\xampp\\htdocs\\240102006\\app\\Views\\layout\\home.php', 36)
+ 2 SYSTEMPATH\View\View.php(226): include('C:\\xampp\\htdocs\\240102006\\app\\Views\\layout\\home.php')
+ 3 SYSTEMPATH\View\View.php(229): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 4 SYSTEMPATH\Common.php(1167): CodeIgniter\View\View->render('layout/home', [], true)
+ 5 APPPATH\Controllers\pages.php(10): view('layout/home')
+ 6 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\pages->index()
+ 7 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\pages))
+ 8 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 9 SYSTEMPATH\Boot.php(363): CodeIgniter\CodeIgniter->run()
+10 SYSTEMPATH\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+11 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+12 SYSTEMPATH\rewrite.php(44): require_once('C:\\xampp\\htdocs\\240102006\\public\\index.php')
+DEBUG - 2025-10-01 06:29:17 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+CRITICAL - 2025-10-01 06:29:17 --> ErrorException: Undefined variable $neraca
+[Method: GET, Route: pages]
+in APPPATH\Views\layout\home.php on line 36.
+ 1 APPPATH\Views\layout\home.php(36): CodeIgniter\Debug\Exceptions->errorHandler(2, 'Undefined variable $neraca', 'C:\\xampp\\htdocs\\240102006\\app\\Views\\layout\\home.php', 36)
+ 2 SYSTEMPATH\View\View.php(226): include('C:\\xampp\\htdocs\\240102006\\app\\Views\\layout\\home.php')
+ 3 SYSTEMPATH\View\View.php(229): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 4 SYSTEMPATH\Common.php(1167): CodeIgniter\View\View->render('layout/home', [], true)
+ 5 APPPATH\Controllers\pages.php(10): view('layout/home')
+ 6 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\pages->index()
+ 7 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\pages))
+ 8 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 9 SYSTEMPATH\Boot.php(363): CodeIgniter\CodeIgniter->run()
+10 SYSTEMPATH\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+11 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+12 SYSTEMPATH\rewrite.php(44): require_once('C:\\xampp\\htdocs\\240102006\\public\\index.php')
+DEBUG - 2025-10-01 06:29:18 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+CRITICAL - 2025-10-01 06:29:18 --> ErrorException: Undefined variable $neraca
+[Method: GET, Route: pages]
+in APPPATH\Views\layout\home.php on line 36.
+ 1 APPPATH\Views\layout\home.php(36): CodeIgniter\Debug\Exceptions->errorHandler(2, 'Undefined variable $neraca', 'C:\\xampp\\htdocs\\240102006\\app\\Views\\layout\\home.php', 36)
+ 2 SYSTEMPATH\View\View.php(226): include('C:\\xampp\\htdocs\\240102006\\app\\Views\\layout\\home.php')
+ 3 SYSTEMPATH\View\View.php(229): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 4 SYSTEMPATH\Common.php(1167): CodeIgniter\View\View->render('layout/home', [], true)
+ 5 APPPATH\Controllers\pages.php(10): view('layout/home')
+ 6 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\pages->index()
+ 7 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\pages))
+ 8 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 9 SYSTEMPATH\Boot.php(363): CodeIgniter\CodeIgniter->run()
+10 SYSTEMPATH\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+11 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+12 SYSTEMPATH\rewrite.php(44): require_once('C:\\xampp\\htdocs\\240102006\\public\\index.php')
+DEBUG - 2025-10-01 06:29:18 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+CRITICAL - 2025-10-01 06:29:18 --> ErrorException: Undefined variable $neraca
+[Method: GET, Route: pages]
+in APPPATH\Views\layout\home.php on line 36.
+ 1 APPPATH\Views\layout\home.php(36): CodeIgniter\Debug\Exceptions->errorHandler(2, 'Undefined variable $neraca', 'C:\\xampp\\htdocs\\240102006\\app\\Views\\layout\\home.php', 36)
+ 2 SYSTEMPATH\View\View.php(226): include('C:\\xampp\\htdocs\\240102006\\app\\Views\\layout\\home.php')
+ 3 SYSTEMPATH\View\View.php(229): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 4 SYSTEMPATH\Common.php(1167): CodeIgniter\View\View->render('layout/home', [], true)
+ 5 APPPATH\Controllers\pages.php(10): view('layout/home')
+ 6 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\pages->index()
+ 7 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\pages))
+ 8 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 9 SYSTEMPATH\Boot.php(363): CodeIgniter\CodeIgniter->run()
+10 SYSTEMPATH\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+11 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+12 SYSTEMPATH\rewrite.php(44): require_once('C:\\xampp\\htdocs\\240102006\\public\\index.php')
+DEBUG - 2025-10-01 06:29:18 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+CRITICAL - 2025-10-01 06:29:18 --> ErrorException: Undefined variable $neraca
+[Method: GET, Route: pages]
+in APPPATH\Views\layout\home.php on line 36.
+ 1 APPPATH\Views\layout\home.php(36): CodeIgniter\Debug\Exceptions->errorHandler(2, 'Undefined variable $neraca', 'C:\\xampp\\htdocs\\240102006\\app\\Views\\layout\\home.php', 36)
+ 2 SYSTEMPATH\View\View.php(226): include('C:\\xampp\\htdocs\\240102006\\app\\Views\\layout\\home.php')
+ 3 SYSTEMPATH\View\View.php(229): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 4 SYSTEMPATH\Common.php(1167): CodeIgniter\View\View->render('layout/home', [], true)
+ 5 APPPATH\Controllers\pages.php(10): view('layout/home')
+ 6 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\pages->index()
+ 7 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\pages))
+ 8 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 9 SYSTEMPATH\Boot.php(363): CodeIgniter\CodeIgniter->run()
+10 SYSTEMPATH\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+11 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+12 SYSTEMPATH\rewrite.php(44): require_once('C:\\xampp\\htdocs\\240102006\\public\\index.php')
+DEBUG - 2025-10-01 06:29:18 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+CRITICAL - 2025-10-01 06:29:18 --> ErrorException: Undefined variable $neraca
+[Method: GET, Route: pages]
+in APPPATH\Views\layout\home.php on line 36.
+ 1 APPPATH\Views\layout\home.php(36): CodeIgniter\Debug\Exceptions->errorHandler(2, 'Undefined variable $neraca', 'C:\\xampp\\htdocs\\240102006\\app\\Views\\layout\\home.php', 36)
+ 2 SYSTEMPATH\View\View.php(226): include('C:\\xampp\\htdocs\\240102006\\app\\Views\\layout\\home.php')
+ 3 SYSTEMPATH\View\View.php(229): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 4 SYSTEMPATH\Common.php(1167): CodeIgniter\View\View->render('layout/home', [], true)
+ 5 APPPATH\Controllers\pages.php(10): view('layout/home')
+ 6 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\pages->index()
+ 7 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\pages))
+ 8 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 9 SYSTEMPATH\Boot.php(363): CodeIgniter\CodeIgniter->run()
+10 SYSTEMPATH\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+11 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+12 SYSTEMPATH\rewrite.php(44): require_once('C:\\xampp\\htdocs\\240102006\\public\\index.php')
+DEBUG - 2025-10-01 06:29:18 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+CRITICAL - 2025-10-01 06:29:18 --> ErrorException: Undefined variable $neraca
+[Method: GET, Route: pages]
+in APPPATH\Views\layout\home.php on line 36.
+ 1 APPPATH\Views\layout\home.php(36): CodeIgniter\Debug\Exceptions->errorHandler(2, 'Undefined variable $neraca', 'C:\\xampp\\htdocs\\240102006\\app\\Views\\layout\\home.php', 36)
+ 2 SYSTEMPATH\View\View.php(226): include('C:\\xampp\\htdocs\\240102006\\app\\Views\\layout\\home.php')
+ 3 SYSTEMPATH\View\View.php(229): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 4 SYSTEMPATH\Common.php(1167): CodeIgniter\View\View->render('layout/home', [], true)
+ 5 APPPATH\Controllers\pages.php(10): view('layout/home')
+ 6 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\pages->index()
+ 7 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\pages))
+ 8 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 9 SYSTEMPATH\Boot.php(363): CodeIgniter\CodeIgniter->run()
+10 SYSTEMPATH\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+11 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+12 SYSTEMPATH\rewrite.php(44): require_once('C:\\xampp\\htdocs\\240102006\\public\\index.php')
+DEBUG - 2025-10-01 06:29:19 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+CRITICAL - 2025-10-01 06:29:19 --> ErrorException: Undefined variable $neraca
+[Method: GET, Route: pages]
+in APPPATH\Views\layout\home.php on line 36.
+ 1 APPPATH\Views\layout\home.php(36): CodeIgniter\Debug\Exceptions->errorHandler(2, 'Undefined variable $neraca', 'C:\\xampp\\htdocs\\240102006\\app\\Views\\layout\\home.php', 36)
+ 2 SYSTEMPATH\View\View.php(226): include('C:\\xampp\\htdocs\\240102006\\app\\Views\\layout\\home.php')
+ 3 SYSTEMPATH\View\View.php(229): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 4 SYSTEMPATH\Common.php(1167): CodeIgniter\View\View->render('layout/home', [], true)
+ 5 APPPATH\Controllers\pages.php(10): view('layout/home')
+ 6 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\pages->index()
+ 7 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\pages))
+ 8 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 9 SYSTEMPATH\Boot.php(363): CodeIgniter\CodeIgniter->run()
+10 SYSTEMPATH\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+11 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+12 SYSTEMPATH\rewrite.php(44): require_once('C:\\xampp\\htdocs\\240102006\\public\\index.php')
+DEBUG - 2025-10-01 06:29:19 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+CRITICAL - 2025-10-01 06:29:19 --> ErrorException: Undefined variable $neraca
+[Method: GET, Route: pages]
+in APPPATH\Views\layout\home.php on line 36.
+ 1 APPPATH\Views\layout\home.php(36): CodeIgniter\Debug\Exceptions->errorHandler(2, 'Undefined variable $neraca', 'C:\\xampp\\htdocs\\240102006\\app\\Views\\layout\\home.php', 36)
+ 2 SYSTEMPATH\View\View.php(226): include('C:\\xampp\\htdocs\\240102006\\app\\Views\\layout\\home.php')
+ 3 SYSTEMPATH\View\View.php(229): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 4 SYSTEMPATH\Common.php(1167): CodeIgniter\View\View->render('layout/home', [], true)
+ 5 APPPATH\Controllers\pages.php(10): view('layout/home')
+ 6 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\pages->index()
+ 7 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\pages))
+ 8 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 9 SYSTEMPATH\Boot.php(363): CodeIgniter\CodeIgniter->run()
+10 SYSTEMPATH\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+11 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+12 SYSTEMPATH\rewrite.php(44): require_once('C:\\xampp\\htdocs\\240102006\\public\\index.php')
+DEBUG - 2025-10-01 06:33:10 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+CRITICAL - 2025-10-01 06:33:10 --> ErrorException: Undefined variable $neraca
+[Method: GET, Route: /]
+in APPPATH\Views\layout\home.php on line 36.
+ 1 APPPATH\Views\layout\home.php(36): CodeIgniter\Debug\Exceptions->errorHandler(2, 'Undefined variable $neraca', 'C:\\xampp\\htdocs\\240102006\\app\\Views\\layout\\home.php', 36)
+ 2 SYSTEMPATH\View\View.php(226): include('C:\\xampp\\htdocs\\240102006\\app\\Views\\layout\\home.php')
+ 3 SYSTEMPATH\View\View.php(229): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 4 SYSTEMPATH\Common.php(1167): CodeIgniter\View\View->render('layout/home', [], true)
+ 5 APPPATH\Controllers\pages.php(10): view('layout/home')
+ 6 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\pages->index()
+ 7 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\pages))
+ 8 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 9 SYSTEMPATH\Boot.php(363): CodeIgniter\CodeIgniter->run()
+10 SYSTEMPATH\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+11 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+DEBUG - 2025-10-01 06:34:13 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+CRITICAL - 2025-10-01 06:34:13 --> ErrorException: Undefined variable $Neraca
+[Method: GET, Route: /]
+in APPPATH\Views\layout\home.php on line 36.
+ 1 APPPATH\Views\layout\home.php(36): CodeIgniter\Debug\Exceptions->errorHandler(2, 'Undefined variable $Neraca', 'C:\\xampp\\htdocs\\240102006\\app\\Views\\layout\\home.php', 36)
+ 2 SYSTEMPATH\View\View.php(226): include('C:\\xampp\\htdocs\\240102006\\app\\Views\\layout\\home.php')
+ 3 SYSTEMPATH\View\View.php(229): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 4 SYSTEMPATH\Common.php(1167): CodeIgniter\View\View->render('layout/home', [], true)
+ 5 APPPATH\Controllers\pages.php(10): view('layout/home')
+ 6 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\pages->index()
+ 7 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\pages))
+ 8 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 9 SYSTEMPATH\Boot.php(363): CodeIgniter\CodeIgniter->run()
+10 SYSTEMPATH\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+11 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+DEBUG - 2025-10-01 06:34:14 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+CRITICAL - 2025-10-01 06:34:14 --> ErrorException: Undefined variable $Neraca
+[Method: GET, Route: /]
+in APPPATH\Views\layout\home.php on line 36.
+ 1 APPPATH\Views\layout\home.php(36): CodeIgniter\Debug\Exceptions->errorHandler(2, 'Undefined variable $Neraca', 'C:\\xampp\\htdocs\\240102006\\app\\Views\\layout\\home.php', 36)
+ 2 SYSTEMPATH\View\View.php(226): include('C:\\xampp\\htdocs\\240102006\\app\\Views\\layout\\home.php')
+ 3 SYSTEMPATH\View\View.php(229): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 4 SYSTEMPATH\Common.php(1167): CodeIgniter\View\View->render('layout/home', [], true)
+ 5 APPPATH\Controllers\pages.php(10): view('layout/home')
+ 6 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\pages->index()
+ 7 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\pages))
+ 8 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 9 SYSTEMPATH\Boot.php(363): CodeIgniter\CodeIgniter->run()
+10 SYSTEMPATH\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+11 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+DEBUG - 2025-10-01 06:34:14 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+CRITICAL - 2025-10-01 06:34:14 --> ErrorException: Undefined variable $Neraca
+[Method: GET, Route: /]
+in APPPATH\Views\layout\home.php on line 36.
+ 1 APPPATH\Views\layout\home.php(36): CodeIgniter\Debug\Exceptions->errorHandler(2, 'Undefined variable $Neraca', 'C:\\xampp\\htdocs\\240102006\\app\\Views\\layout\\home.php', 36)
+ 2 SYSTEMPATH\View\View.php(226): include('C:\\xampp\\htdocs\\240102006\\app\\Views\\layout\\home.php')
+ 3 SYSTEMPATH\View\View.php(229): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 4 SYSTEMPATH\Common.php(1167): CodeIgniter\View\View->render('layout/home', [], true)
+ 5 APPPATH\Controllers\pages.php(10): view('layout/home')
+ 6 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\pages->index()
+ 7 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\pages))
+ 8 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 9 SYSTEMPATH\Boot.php(363): CodeIgniter\CodeIgniter->run()
+10 SYSTEMPATH\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+11 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+DEBUG - 2025-10-01 06:34:14 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+CRITICAL - 2025-10-01 06:34:14 --> ErrorException: Undefined variable $Neraca
+[Method: GET, Route: /]
+in APPPATH\Views\layout\home.php on line 36.
+ 1 APPPATH\Views\layout\home.php(36): CodeIgniter\Debug\Exceptions->errorHandler(2, 'Undefined variable $Neraca', 'C:\\xampp\\htdocs\\240102006\\app\\Views\\layout\\home.php', 36)
+ 2 SYSTEMPATH\View\View.php(226): include('C:\\xampp\\htdocs\\240102006\\app\\Views\\layout\\home.php')
+ 3 SYSTEMPATH\View\View.php(229): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 4 SYSTEMPATH\Common.php(1167): CodeIgniter\View\View->render('layout/home', [], true)
+ 5 APPPATH\Controllers\pages.php(10): view('layout/home')
+ 6 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\pages->index()
+ 7 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\pages))
+ 8 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 9 SYSTEMPATH\Boot.php(363): CodeIgniter\CodeIgniter->run()
+10 SYSTEMPATH\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+11 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+DEBUG - 2025-10-01 06:34:15 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+CRITICAL - 2025-10-01 06:34:15 --> ErrorException: Undefined variable $Neraca
+[Method: GET, Route: /]
+in APPPATH\Views\layout\home.php on line 36.
+ 1 APPPATH\Views\layout\home.php(36): CodeIgniter\Debug\Exceptions->errorHandler(2, 'Undefined variable $Neraca', 'C:\\xampp\\htdocs\\240102006\\app\\Views\\layout\\home.php', 36)
+ 2 SYSTEMPATH\View\View.php(226): include('C:\\xampp\\htdocs\\240102006\\app\\Views\\layout\\home.php')
+ 3 SYSTEMPATH\View\View.php(229): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 4 SYSTEMPATH\Common.php(1167): CodeIgniter\View\View->render('layout/home', [], true)
+ 5 APPPATH\Controllers\pages.php(10): view('layout/home')
+ 6 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\pages->index()
+ 7 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\pages))
+ 8 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 9 SYSTEMPATH\Boot.php(363): CodeIgniter\CodeIgniter->run()
+10 SYSTEMPATH\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+11 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+DEBUG - 2025-10-01 06:34:15 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+CRITICAL - 2025-10-01 06:34:15 --> ErrorException: Undefined variable $Neraca
+[Method: GET, Route: /]
+in APPPATH\Views\layout\home.php on line 36.
+ 1 APPPATH\Views\layout\home.php(36): CodeIgniter\Debug\Exceptions->errorHandler(2, 'Undefined variable $Neraca', 'C:\\xampp\\htdocs\\240102006\\app\\Views\\layout\\home.php', 36)
+ 2 SYSTEMPATH\View\View.php(226): include('C:\\xampp\\htdocs\\240102006\\app\\Views\\layout\\home.php')
+ 3 SYSTEMPATH\View\View.php(229): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 4 SYSTEMPATH\Common.php(1167): CodeIgniter\View\View->render('layout/home', [], true)
+ 5 APPPATH\Controllers\pages.php(10): view('layout/home')
+ 6 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\pages->index()
+ 7 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\pages))
+ 8 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 9 SYSTEMPATH\Boot.php(363): CodeIgniter\CodeIgniter->run()
+10 SYSTEMPATH\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+11 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+DEBUG - 2025-10-01 06:34:15 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+CRITICAL - 2025-10-01 06:34:15 --> ErrorException: Undefined variable $Neraca
+[Method: GET, Route: /]
+in APPPATH\Views\layout\home.php on line 36.
+ 1 APPPATH\Views\layout\home.php(36): CodeIgniter\Debug\Exceptions->errorHandler(2, 'Undefined variable $Neraca', 'C:\\xampp\\htdocs\\240102006\\app\\Views\\layout\\home.php', 36)
+ 2 SYSTEMPATH\View\View.php(226): include('C:\\xampp\\htdocs\\240102006\\app\\Views\\layout\\home.php')
+ 3 SYSTEMPATH\View\View.php(229): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 4 SYSTEMPATH\Common.php(1167): CodeIgniter\View\View->render('layout/home', [], true)
+ 5 APPPATH\Controllers\pages.php(10): view('layout/home')
+ 6 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\pages->index()
+ 7 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\pages))
+ 8 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 9 SYSTEMPATH\Boot.php(363): CodeIgniter\CodeIgniter->run()
+10 SYSTEMPATH\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+11 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+DEBUG - 2025-10-01 06:34:16 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+CRITICAL - 2025-10-01 06:34:16 --> ErrorException: Undefined variable $Neraca
+[Method: GET, Route: /]
+in APPPATH\Views\layout\home.php on line 36.
+ 1 APPPATH\Views\layout\home.php(36): CodeIgniter\Debug\Exceptions->errorHandler(2, 'Undefined variable $Neraca', 'C:\\xampp\\htdocs\\240102006\\app\\Views\\layout\\home.php', 36)
+ 2 SYSTEMPATH\View\View.php(226): include('C:\\xampp\\htdocs\\240102006\\app\\Views\\layout\\home.php')
+ 3 SYSTEMPATH\View\View.php(229): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 4 SYSTEMPATH\Common.php(1167): CodeIgniter\View\View->render('layout/home', [], true)
+ 5 APPPATH\Controllers\pages.php(10): view('layout/home')
+ 6 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\pages->index()
+ 7 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\pages))
+ 8 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 9 SYSTEMPATH\Boot.php(363): CodeIgniter\CodeIgniter->run()
+10 SYSTEMPATH\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+11 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+DEBUG - 2025-10-01 06:34:16 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+CRITICAL - 2025-10-01 06:34:16 --> ErrorException: Undefined variable $Neraca
+[Method: GET, Route: /]
+in APPPATH\Views\layout\home.php on line 36.
+ 1 APPPATH\Views\layout\home.php(36): CodeIgniter\Debug\Exceptions->errorHandler(2, 'Undefined variable $Neraca', 'C:\\xampp\\htdocs\\240102006\\app\\Views\\layout\\home.php', 36)
+ 2 SYSTEMPATH\View\View.php(226): include('C:\\xampp\\htdocs\\240102006\\app\\Views\\layout\\home.php')
+ 3 SYSTEMPATH\View\View.php(229): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 4 SYSTEMPATH\Common.php(1167): CodeIgniter\View\View->render('layout/home', [], true)
+ 5 APPPATH\Controllers\pages.php(10): view('layout/home')
+ 6 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\pages->index()
+ 7 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\pages))
+ 8 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 9 SYSTEMPATH\Boot.php(363): CodeIgniter\CodeIgniter->run()
+10 SYSTEMPATH\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+11 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+DEBUG - 2025-10-01 06:34:17 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+CRITICAL - 2025-10-01 06:34:17 --> ErrorException: Undefined variable $Neraca
+[Method: GET, Route: /]
+in APPPATH\Views\layout\home.php on line 36.
+ 1 APPPATH\Views\layout\home.php(36): CodeIgniter\Debug\Exceptions->errorHandler(2, 'Undefined variable $Neraca', 'C:\\xampp\\htdocs\\240102006\\app\\Views\\layout\\home.php', 36)
+ 2 SYSTEMPATH\View\View.php(226): include('C:\\xampp\\htdocs\\240102006\\app\\Views\\layout\\home.php')
+ 3 SYSTEMPATH\View\View.php(229): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 4 SYSTEMPATH\Common.php(1167): CodeIgniter\View\View->render('layout/home', [], true)
+ 5 APPPATH\Controllers\pages.php(10): view('layout/home')
+ 6 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\pages->index()
+ 7 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\pages))
+ 8 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 9 SYSTEMPATH\Boot.php(363): CodeIgniter\CodeIgniter->run()
+10 SYSTEMPATH\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+11 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+DEBUG - 2025-10-01 06:34:17 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+CRITICAL - 2025-10-01 06:34:17 --> ErrorException: Undefined variable $Neraca
+[Method: GET, Route: /]
+in APPPATH\Views\layout\home.php on line 36.
+ 1 APPPATH\Views\layout\home.php(36): CodeIgniter\Debug\Exceptions->errorHandler(2, 'Undefined variable $Neraca', 'C:\\xampp\\htdocs\\240102006\\app\\Views\\layout\\home.php', 36)
+ 2 SYSTEMPATH\View\View.php(226): include('C:\\xampp\\htdocs\\240102006\\app\\Views\\layout\\home.php')
+ 3 SYSTEMPATH\View\View.php(229): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 4 SYSTEMPATH\Common.php(1167): CodeIgniter\View\View->render('layout/home', [], true)
+ 5 APPPATH\Controllers\pages.php(10): view('layout/home')
+ 6 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\pages->index()
+ 7 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\pages))
+ 8 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 9 SYSTEMPATH\Boot.php(363): CodeIgniter\CodeIgniter->run()
+10 SYSTEMPATH\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+11 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+DEBUG - 2025-10-01 06:36:12 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+CRITICAL - 2025-10-01 06:36:12 --> ErrorException: Undefined variable $Neraca
+[Method: GET, Route: /]
+in APPPATH\Views\layout\home.php on line 36.
+ 1 APPPATH\Views\layout\home.php(36): CodeIgniter\Debug\Exceptions->errorHandler(2, 'Undefined variable $Neraca', 'C:\\xampp\\htdocs\\240102006\\app\\Views\\layout\\home.php', 36)
+ 2 SYSTEMPATH\View\View.php(226): include('C:\\xampp\\htdocs\\240102006\\app\\Views\\layout\\home.php')
+ 3 SYSTEMPATH\View\View.php(229): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 4 SYSTEMPATH\Common.php(1167): CodeIgniter\View\View->render('layout/home', [], true)
+ 5 APPPATH\Controllers\pages.php(10): view('layout/home')
+ 6 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\pages->index()
+ 7 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\pages))
+ 8 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 9 SYSTEMPATH\Boot.php(363): CodeIgniter\CodeIgniter->run()
+10 SYSTEMPATH\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+11 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+DEBUG - 2025-10-01 06:36:19 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+CRITICAL - 2025-10-01 06:36:19 --> ErrorException: Undefined variable $Neraca
+[Method: GET, Route: /]
+in APPPATH\Views\layout\home.php on line 36.
+ 1 APPPATH\Views\layout\home.php(36): CodeIgniter\Debug\Exceptions->errorHandler(2, 'Undefined variable $Neraca', 'C:\\xampp\\htdocs\\240102006\\app\\Views\\layout\\home.php', 36)
+ 2 SYSTEMPATH\View\View.php(226): include('C:\\xampp\\htdocs\\240102006\\app\\Views\\layout\\home.php')
+ 3 SYSTEMPATH\View\View.php(229): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 4 SYSTEMPATH\Common.php(1167): CodeIgniter\View\View->render('layout/home', [], true)
+ 5 APPPATH\Controllers\pages.php(10): view('layout/home')
+ 6 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\pages->index()
+ 7 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\pages))
+ 8 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 9 SYSTEMPATH\Boot.php(363): CodeIgniter\CodeIgniter->run()
+10 SYSTEMPATH\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+11 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+12 SYSTEMPATH\rewrite.php(44): require_once('C:\\xampp\\htdocs\\240102006\\public\\index.php')
+DEBUG - 2025-10-01 06:36:25 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+CRITICAL - 2025-10-01 06:36:25 --> ErrorException: Undefined variable $Neraca
+[Method: GET, Route: /]
+in APPPATH\Views\layout\home.php on line 36.
+ 1 APPPATH\Views\layout\home.php(36): CodeIgniter\Debug\Exceptions->errorHandler(2, 'Undefined variable $Neraca', 'C:\\xampp\\htdocs\\240102006\\app\\Views\\layout\\home.php', 36)
+ 2 SYSTEMPATH\View\View.php(226): include('C:\\xampp\\htdocs\\240102006\\app\\Views\\layout\\home.php')
+ 3 SYSTEMPATH\View\View.php(229): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 4 SYSTEMPATH\Common.php(1167): CodeIgniter\View\View->render('layout/home', [], true)
+ 5 APPPATH\Controllers\pages.php(10): view('layout/home')
+ 6 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\pages->index()
+ 7 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\pages))
+ 8 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 9 SYSTEMPATH\Boot.php(363): CodeIgniter\CodeIgniter->run()
+10 SYSTEMPATH\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+11 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+12 SYSTEMPATH\rewrite.php(44): require_once('C:\\xampp\\htdocs\\240102006\\public\\index.php')
+DEBUG - 2025-10-01 06:36:35 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+CRITICAL - 2025-10-01 06:36:35 --> ErrorException: Undefined variable $Neraca
+[Method: GET, Route: /]
+in APPPATH\Views\layout\home.php on line 36.
+ 1 APPPATH\Views\layout\home.php(36): CodeIgniter\Debug\Exceptions->errorHandler(2, 'Undefined variable $Neraca', 'C:\\xampp\\htdocs\\240102006\\app\\Views\\layout\\home.php', 36)
+ 2 SYSTEMPATH\View\View.php(226): include('C:\\xampp\\htdocs\\240102006\\app\\Views\\layout\\home.php')
+ 3 SYSTEMPATH\View\View.php(229): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 4 SYSTEMPATH\Common.php(1167): CodeIgniter\View\View->render('layout/home', [], true)
+ 5 APPPATH\Controllers\pages.php(10): view('layout/home')
+ 6 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\pages->index()
+ 7 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\pages))
+ 8 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 9 SYSTEMPATH\Boot.php(363): CodeIgniter\CodeIgniter->run()
+10 SYSTEMPATH\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+11 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+12 SYSTEMPATH\rewrite.php(44): require_once('C:\\xampp\\htdocs\\240102006\\public\\index.php')
+DEBUG - 2025-10-01 06:37:00 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+CRITICAL - 2025-10-01 06:37:00 --> ErrorException: Undefined variable $Neraca
+[Method: GET, Route: /]
+in APPPATH\Views\layout\home.php on line 36.
+ 1 APPPATH\Views\layout\home.php(36): CodeIgniter\Debug\Exceptions->errorHandler(2, 'Undefined variable $Neraca', 'C:\\xampp\\htdocs\\240102006\\app\\Views\\layout\\home.php', 36)
+ 2 SYSTEMPATH\View\View.php(226): include('C:\\xampp\\htdocs\\240102006\\app\\Views\\layout\\home.php')
+ 3 SYSTEMPATH\View\View.php(229): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 4 SYSTEMPATH\Common.php(1167): CodeIgniter\View\View->render('layout/home', [], true)
+ 5 APPPATH\Controllers\pages.php(10): view('layout/home')
+ 6 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\pages->index()
+ 7 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\pages))
+ 8 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 9 SYSTEMPATH\Boot.php(363): CodeIgniter\CodeIgniter->run()
+10 SYSTEMPATH\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+11 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+12 SYSTEMPATH\rewrite.php(44): require_once('C:\\xampp\\htdocs\\240102006\\public\\index.php')
+DEBUG - 2025-10-01 06:37:23 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+CRITICAL - 2025-10-01 06:37:23 --> ErrorException: Undefined variable $Neraca
+[Method: GET, Route: /]
+in APPPATH\Views\layout\home.php on line 36.
+ 1 APPPATH\Views\layout\home.php(36): CodeIgniter\Debug\Exceptions->errorHandler(2, 'Undefined variable $Neraca', 'C:\\xampp\\htdocs\\240102006\\app\\Views\\layout\\home.php', 36)
+ 2 SYSTEMPATH\View\View.php(226): include('C:\\xampp\\htdocs\\240102006\\app\\Views\\layout\\home.php')
+ 3 SYSTEMPATH\View\View.php(229): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 4 SYSTEMPATH\Common.php(1167): CodeIgniter\View\View->render('layout/home', [], true)
+ 5 APPPATH\Controllers\pages.php(10): view('layout/home')
+ 6 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\pages->index()
+ 7 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\pages))
+ 8 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 9 SYSTEMPATH\Boot.php(363): CodeIgniter\CodeIgniter->run()
+10 SYSTEMPATH\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+11 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+12 SYSTEMPATH\rewrite.php(44): require_once('C:\\xampp\\htdocs\\240102006\\public\\index.php')
+DEBUG - 2025-10-01 06:37:23 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+CRITICAL - 2025-10-01 06:37:23 --> ErrorException: Undefined variable $Neraca
+[Method: GET, Route: /]
+in APPPATH\Views\layout\home.php on line 36.
+ 1 APPPATH\Views\layout\home.php(36): CodeIgniter\Debug\Exceptions->errorHandler(2, 'Undefined variable $Neraca', 'C:\\xampp\\htdocs\\240102006\\app\\Views\\layout\\home.php', 36)
+ 2 SYSTEMPATH\View\View.php(226): include('C:\\xampp\\htdocs\\240102006\\app\\Views\\layout\\home.php')
+ 3 SYSTEMPATH\View\View.php(229): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 4 SYSTEMPATH\Common.php(1167): CodeIgniter\View\View->render('layout/home', [], true)
+ 5 APPPATH\Controllers\pages.php(10): view('layout/home')
+ 6 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\pages->index()
+ 7 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\pages))
+ 8 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 9 SYSTEMPATH\Boot.php(363): CodeIgniter\CodeIgniter->run()
+10 SYSTEMPATH\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+11 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+12 SYSTEMPATH\rewrite.php(44): require_once('C:\\xampp\\htdocs\\240102006\\public\\index.php')
+DEBUG - 2025-10-01 06:37:23 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+CRITICAL - 2025-10-01 06:37:23 --> ErrorException: Undefined variable $Neraca
+[Method: GET, Route: /]
+in APPPATH\Views\layout\home.php on line 36.
+ 1 APPPATH\Views\layout\home.php(36): CodeIgniter\Debug\Exceptions->errorHandler(2, 'Undefined variable $Neraca', 'C:\\xampp\\htdocs\\240102006\\app\\Views\\layout\\home.php', 36)
+ 2 SYSTEMPATH\View\View.php(226): include('C:\\xampp\\htdocs\\240102006\\app\\Views\\layout\\home.php')
+ 3 SYSTEMPATH\View\View.php(229): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 4 SYSTEMPATH\Common.php(1167): CodeIgniter\View\View->render('layout/home', [], true)
+ 5 APPPATH\Controllers\pages.php(10): view('layout/home')
+ 6 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\pages->index()
+ 7 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\pages))
+ 8 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 9 SYSTEMPATH\Boot.php(363): CodeIgniter\CodeIgniter->run()
+10 SYSTEMPATH\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+11 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+12 SYSTEMPATH\rewrite.php(44): require_once('C:\\xampp\\htdocs\\240102006\\public\\index.php')
+DEBUG - 2025-10-01 06:37:24 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+CRITICAL - 2025-10-01 06:37:24 --> ErrorException: Undefined variable $Neraca
+[Method: GET, Route: /]
+in APPPATH\Views\layout\home.php on line 36.
+ 1 APPPATH\Views\layout\home.php(36): CodeIgniter\Debug\Exceptions->errorHandler(2, 'Undefined variable $Neraca', 'C:\\xampp\\htdocs\\240102006\\app\\Views\\layout\\home.php', 36)
+ 2 SYSTEMPATH\View\View.php(226): include('C:\\xampp\\htdocs\\240102006\\app\\Views\\layout\\home.php')
+ 3 SYSTEMPATH\View\View.php(229): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 4 SYSTEMPATH\Common.php(1167): CodeIgniter\View\View->render('layout/home', [], true)
+ 5 APPPATH\Controllers\pages.php(10): view('layout/home')
+ 6 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\pages->index()
+ 7 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\pages))
+ 8 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 9 SYSTEMPATH\Boot.php(363): CodeIgniter\CodeIgniter->run()
+10 SYSTEMPATH\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+11 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+12 SYSTEMPATH\rewrite.php(44): require_once('C:\\xampp\\htdocs\\240102006\\public\\index.php')
+DEBUG - 2025-10-01 06:37:24 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+CRITICAL - 2025-10-01 06:37:24 --> ErrorException: Undefined variable $Neraca
+[Method: GET, Route: /]
+in APPPATH\Views\layout\home.php on line 36.
+ 1 APPPATH\Views\layout\home.php(36): CodeIgniter\Debug\Exceptions->errorHandler(2, 'Undefined variable $Neraca', 'C:\\xampp\\htdocs\\240102006\\app\\Views\\layout\\home.php', 36)
+ 2 SYSTEMPATH\View\View.php(226): include('C:\\xampp\\htdocs\\240102006\\app\\Views\\layout\\home.php')
+ 3 SYSTEMPATH\View\View.php(229): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 4 SYSTEMPATH\Common.php(1167): CodeIgniter\View\View->render('layout/home', [], true)
+ 5 APPPATH\Controllers\pages.php(10): view('layout/home')
+ 6 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\pages->index()
+ 7 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\pages))
+ 8 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 9 SYSTEMPATH\Boot.php(363): CodeIgniter\CodeIgniter->run()
+10 SYSTEMPATH\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+11 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+12 SYSTEMPATH\rewrite.php(44): require_once('C:\\xampp\\htdocs\\240102006\\public\\index.php')
+DEBUG - 2025-10-01 06:37:24 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+CRITICAL - 2025-10-01 06:37:24 --> ErrorException: Undefined variable $Neraca
+[Method: GET, Route: /]
+in APPPATH\Views\layout\home.php on line 36.
+ 1 APPPATH\Views\layout\home.php(36): CodeIgniter\Debug\Exceptions->errorHandler(2, 'Undefined variable $Neraca', 'C:\\xampp\\htdocs\\240102006\\app\\Views\\layout\\home.php', 36)
+ 2 SYSTEMPATH\View\View.php(226): include('C:\\xampp\\htdocs\\240102006\\app\\Views\\layout\\home.php')
+ 3 SYSTEMPATH\View\View.php(229): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 4 SYSTEMPATH\Common.php(1167): CodeIgniter\View\View->render('layout/home', [], true)
+ 5 APPPATH\Controllers\pages.php(10): view('layout/home')
+ 6 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\pages->index()
+ 7 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\pages))
+ 8 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 9 SYSTEMPATH\Boot.php(363): CodeIgniter\CodeIgniter->run()
+10 SYSTEMPATH\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+11 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+12 SYSTEMPATH\rewrite.php(44): require_once('C:\\xampp\\htdocs\\240102006\\public\\index.php')
+DEBUG - 2025-10-01 06:37:24 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+CRITICAL - 2025-10-01 06:37:24 --> ErrorException: Undefined variable $Neraca
+[Method: GET, Route: /]
+in APPPATH\Views\layout\home.php on line 36.
+ 1 APPPATH\Views\layout\home.php(36): CodeIgniter\Debug\Exceptions->errorHandler(2, 'Undefined variable $Neraca', 'C:\\xampp\\htdocs\\240102006\\app\\Views\\layout\\home.php', 36)
+ 2 SYSTEMPATH\View\View.php(226): include('C:\\xampp\\htdocs\\240102006\\app\\Views\\layout\\home.php')
+ 3 SYSTEMPATH\View\View.php(229): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 4 SYSTEMPATH\Common.php(1167): CodeIgniter\View\View->render('layout/home', [], true)
+ 5 APPPATH\Controllers\pages.php(10): view('layout/home')
+ 6 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\pages->index()
+ 7 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\pages))
+ 8 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 9 SYSTEMPATH\Boot.php(363): CodeIgniter\CodeIgniter->run()
+10 SYSTEMPATH\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+11 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+12 SYSTEMPATH\rewrite.php(44): require_once('C:\\xampp\\htdocs\\240102006\\public\\index.php')
+DEBUG - 2025-10-01 06:37:24 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+CRITICAL - 2025-10-01 06:37:24 --> ErrorException: Undefined variable $Neraca
+[Method: GET, Route: /]
+in APPPATH\Views\layout\home.php on line 36.
+ 1 APPPATH\Views\layout\home.php(36): CodeIgniter\Debug\Exceptions->errorHandler(2, 'Undefined variable $Neraca', 'C:\\xampp\\htdocs\\240102006\\app\\Views\\layout\\home.php', 36)
+ 2 SYSTEMPATH\View\View.php(226): include('C:\\xampp\\htdocs\\240102006\\app\\Views\\layout\\home.php')
+ 3 SYSTEMPATH\View\View.php(229): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 4 SYSTEMPATH\Common.php(1167): CodeIgniter\View\View->render('layout/home', [], true)
+ 5 APPPATH\Controllers\pages.php(10): view('layout/home')
+ 6 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\pages->index()
+ 7 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\pages))
+ 8 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 9 SYSTEMPATH\Boot.php(363): CodeIgniter\CodeIgniter->run()
+10 SYSTEMPATH\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+11 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+12 SYSTEMPATH\rewrite.php(44): require_once('C:\\xampp\\htdocs\\240102006\\public\\index.php')
+DEBUG - 2025-10-01 06:37:24 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+CRITICAL - 2025-10-01 06:37:24 --> ErrorException: Undefined variable $Neraca
+[Method: GET, Route: /]
+in APPPATH\Views\layout\home.php on line 36.
+ 1 APPPATH\Views\layout\home.php(36): CodeIgniter\Debug\Exceptions->errorHandler(2, 'Undefined variable $Neraca', 'C:\\xampp\\htdocs\\240102006\\app\\Views\\layout\\home.php', 36)
+ 2 SYSTEMPATH\View\View.php(226): include('C:\\xampp\\htdocs\\240102006\\app\\Views\\layout\\home.php')
+ 3 SYSTEMPATH\View\View.php(229): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 4 SYSTEMPATH\Common.php(1167): CodeIgniter\View\View->render('layout/home', [], true)
+ 5 APPPATH\Controllers\pages.php(10): view('layout/home')
+ 6 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\pages->index()
+ 7 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\pages))
+ 8 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 9 SYSTEMPATH\Boot.php(363): CodeIgniter\CodeIgniter->run()
+10 SYSTEMPATH\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+11 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+12 SYSTEMPATH\rewrite.php(44): require_once('C:\\xampp\\htdocs\\240102006\\public\\index.php')
+DEBUG - 2025-10-01 06:37:25 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+CRITICAL - 2025-10-01 06:37:25 --> ErrorException: Undefined variable $Neraca
+[Method: GET, Route: /]
+in APPPATH\Views\layout\home.php on line 36.
+ 1 APPPATH\Views\layout\home.php(36): CodeIgniter\Debug\Exceptions->errorHandler(2, 'Undefined variable $Neraca', 'C:\\xampp\\htdocs\\240102006\\app\\Views\\layout\\home.php', 36)
+ 2 SYSTEMPATH\View\View.php(226): include('C:\\xampp\\htdocs\\240102006\\app\\Views\\layout\\home.php')
+ 3 SYSTEMPATH\View\View.php(229): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 4 SYSTEMPATH\Common.php(1167): CodeIgniter\View\View->render('layout/home', [], true)
+ 5 APPPATH\Controllers\pages.php(10): view('layout/home')
+ 6 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\pages->index()
+ 7 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\pages))
+ 8 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 9 SYSTEMPATH\Boot.php(363): CodeIgniter\CodeIgniter->run()
+10 SYSTEMPATH\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+11 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+12 SYSTEMPATH\rewrite.php(44): require_once('C:\\xampp\\htdocs\\240102006\\public\\index.php')
+DEBUG - 2025-10-01 06:37:25 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+CRITICAL - 2025-10-01 06:37:25 --> ErrorException: Undefined variable $Neraca
+[Method: GET, Route: /]
+in APPPATH\Views\layout\home.php on line 36.
+ 1 APPPATH\Views\layout\home.php(36): CodeIgniter\Debug\Exceptions->errorHandler(2, 'Undefined variable $Neraca', 'C:\\xampp\\htdocs\\240102006\\app\\Views\\layout\\home.php', 36)
+ 2 SYSTEMPATH\View\View.php(226): include('C:\\xampp\\htdocs\\240102006\\app\\Views\\layout\\home.php')
+ 3 SYSTEMPATH\View\View.php(229): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 4 SYSTEMPATH\Common.php(1167): CodeIgniter\View\View->render('layout/home', [], true)
+ 5 APPPATH\Controllers\pages.php(10): view('layout/home')
+ 6 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\pages->index()
+ 7 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\pages))
+ 8 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 9 SYSTEMPATH\Boot.php(363): CodeIgniter\CodeIgniter->run()
+10 SYSTEMPATH\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+11 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+12 SYSTEMPATH\rewrite.php(44): require_once('C:\\xampp\\htdocs\\240102006\\public\\index.php')
+DEBUG - 2025-10-01 06:37:25 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+CRITICAL - 2025-10-01 06:37:25 --> ErrorException: Undefined variable $Neraca
+[Method: GET, Route: /]
+in APPPATH\Views\layout\home.php on line 36.
+ 1 APPPATH\Views\layout\home.php(36): CodeIgniter\Debug\Exceptions->errorHandler(2, 'Undefined variable $Neraca', 'C:\\xampp\\htdocs\\240102006\\app\\Views\\layout\\home.php', 36)
+ 2 SYSTEMPATH\View\View.php(226): include('C:\\xampp\\htdocs\\240102006\\app\\Views\\layout\\home.php')
+ 3 SYSTEMPATH\View\View.php(229): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 4 SYSTEMPATH\Common.php(1167): CodeIgniter\View\View->render('layout/home', [], true)
+ 5 APPPATH\Controllers\pages.php(10): view('layout/home')
+ 6 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\pages->index()
+ 7 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\pages))
+ 8 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 9 SYSTEMPATH\Boot.php(363): CodeIgniter\CodeIgniter->run()
+10 SYSTEMPATH\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+11 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+12 SYSTEMPATH\rewrite.php(44): require_once('C:\\xampp\\htdocs\\240102006\\public\\index.php')
+DEBUG - 2025-10-01 06:37:27 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+CRITICAL - 2025-10-01 06:37:27 --> ErrorException: Undefined variable $Neraca
+[Method: GET, Route: /]
+in APPPATH\Views\layout\home.php on line 36.
+ 1 APPPATH\Views\layout\home.php(36): CodeIgniter\Debug\Exceptions->errorHandler(2, 'Undefined variable $Neraca', 'C:\\xampp\\htdocs\\240102006\\app\\Views\\layout\\home.php', 36)
+ 2 SYSTEMPATH\View\View.php(226): include('C:\\xampp\\htdocs\\240102006\\app\\Views\\layout\\home.php')
+ 3 SYSTEMPATH\View\View.php(229): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 4 SYSTEMPATH\Common.php(1167): CodeIgniter\View\View->render('layout/home', [], true)
+ 5 APPPATH\Controllers\pages.php(10): view('layout/home')
+ 6 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\pages->index()
+ 7 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\pages))
+ 8 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 9 SYSTEMPATH\Boot.php(363): CodeIgniter\CodeIgniter->run()
+10 SYSTEMPATH\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+11 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+12 SYSTEMPATH\rewrite.php(44): require_once('C:\\xampp\\htdocs\\240102006\\public\\index.php')
+DEBUG - 2025-10-01 06:37:28 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+CRITICAL - 2025-10-01 06:37:28 --> ErrorException: Undefined variable $Neraca
+[Method: GET, Route: /]
+in APPPATH\Views\layout\home.php on line 36.
+ 1 APPPATH\Views\layout\home.php(36): CodeIgniter\Debug\Exceptions->errorHandler(2, 'Undefined variable $Neraca', 'C:\\xampp\\htdocs\\240102006\\app\\Views\\layout\\home.php', 36)
+ 2 SYSTEMPATH\View\View.php(226): include('C:\\xampp\\htdocs\\240102006\\app\\Views\\layout\\home.php')
+ 3 SYSTEMPATH\View\View.php(229): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 4 SYSTEMPATH\Common.php(1167): CodeIgniter\View\View->render('layout/home', [], true)
+ 5 APPPATH\Controllers\pages.php(10): view('layout/home')
+ 6 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\pages->index()
+ 7 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\pages))
+ 8 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 9 SYSTEMPATH\Boot.php(363): CodeIgniter\CodeIgniter->run()
+10 SYSTEMPATH\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+11 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+12 SYSTEMPATH\rewrite.php(44): require_once('C:\\xampp\\htdocs\\240102006\\public\\index.php')
+DEBUG - 2025-10-01 06:37:28 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+CRITICAL - 2025-10-01 06:37:28 --> ErrorException: Undefined variable $Neraca
+[Method: GET, Route: /]
+in APPPATH\Views\layout\home.php on line 36.
+ 1 APPPATH\Views\layout\home.php(36): CodeIgniter\Debug\Exceptions->errorHandler(2, 'Undefined variable $Neraca', 'C:\\xampp\\htdocs\\240102006\\app\\Views\\layout\\home.php', 36)
+ 2 SYSTEMPATH\View\View.php(226): include('C:\\xampp\\htdocs\\240102006\\app\\Views\\layout\\home.php')
+ 3 SYSTEMPATH\View\View.php(229): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 4 SYSTEMPATH\Common.php(1167): CodeIgniter\View\View->render('layout/home', [], true)
+ 5 APPPATH\Controllers\pages.php(10): view('layout/home')
+ 6 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\pages->index()
+ 7 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\pages))
+ 8 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 9 SYSTEMPATH\Boot.php(363): CodeIgniter\CodeIgniter->run()
+10 SYSTEMPATH\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+11 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+12 SYSTEMPATH\rewrite.php(44): require_once('C:\\xampp\\htdocs\\240102006\\public\\index.php')
+DEBUG - 2025-10-01 06:37:28 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+CRITICAL - 2025-10-01 06:37:28 --> ErrorException: Undefined variable $Neraca
+[Method: GET, Route: /]
+in APPPATH\Views\layout\home.php on line 36.
+ 1 APPPATH\Views\layout\home.php(36): CodeIgniter\Debug\Exceptions->errorHandler(2, 'Undefined variable $Neraca', 'C:\\xampp\\htdocs\\240102006\\app\\Views\\layout\\home.php', 36)
+ 2 SYSTEMPATH\View\View.php(226): include('C:\\xampp\\htdocs\\240102006\\app\\Views\\layout\\home.php')
+ 3 SYSTEMPATH\View\View.php(229): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 4 SYSTEMPATH\Common.php(1167): CodeIgniter\View\View->render('layout/home', [], true)
+ 5 APPPATH\Controllers\pages.php(10): view('layout/home')
+ 6 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\pages->index()
+ 7 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\pages))
+ 8 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 9 SYSTEMPATH\Boot.php(363): CodeIgniter\CodeIgniter->run()
+10 SYSTEMPATH\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+11 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+12 SYSTEMPATH\rewrite.php(44): require_once('C:\\xampp\\htdocs\\240102006\\public\\index.php')
+DEBUG - 2025-10-01 06:37:28 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+CRITICAL - 2025-10-01 06:37:28 --> ErrorException: Undefined variable $Neraca
+[Method: GET, Route: /]
+in APPPATH\Views\layout\home.php on line 36.
+ 1 APPPATH\Views\layout\home.php(36): CodeIgniter\Debug\Exceptions->errorHandler(2, 'Undefined variable $Neraca', 'C:\\xampp\\htdocs\\240102006\\app\\Views\\layout\\home.php', 36)
+ 2 SYSTEMPATH\View\View.php(226): include('C:\\xampp\\htdocs\\240102006\\app\\Views\\layout\\home.php')
+ 3 SYSTEMPATH\View\View.php(229): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 4 SYSTEMPATH\Common.php(1167): CodeIgniter\View\View->render('layout/home', [], true)
+ 5 APPPATH\Controllers\pages.php(10): view('layout/home')
+ 6 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\pages->index()
+ 7 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\pages))
+ 8 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 9 SYSTEMPATH\Boot.php(363): CodeIgniter\CodeIgniter->run()
+10 SYSTEMPATH\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+11 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+12 SYSTEMPATH\rewrite.php(44): require_once('C:\\xampp\\htdocs\\240102006\\public\\index.php')
+DEBUG - 2025-10-01 06:37:29 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+CRITICAL - 2025-10-01 06:37:29 --> ErrorException: Undefined variable $Neraca
+[Method: GET, Route: /]
+in APPPATH\Views\layout\home.php on line 36.
+ 1 APPPATH\Views\layout\home.php(36): CodeIgniter\Debug\Exceptions->errorHandler(2, 'Undefined variable $Neraca', 'C:\\xampp\\htdocs\\240102006\\app\\Views\\layout\\home.php', 36)
+ 2 SYSTEMPATH\View\View.php(226): include('C:\\xampp\\htdocs\\240102006\\app\\Views\\layout\\home.php')
+ 3 SYSTEMPATH\View\View.php(229): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 4 SYSTEMPATH\Common.php(1167): CodeIgniter\View\View->render('layout/home', [], true)
+ 5 APPPATH\Controllers\pages.php(10): view('layout/home')
+ 6 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\pages->index()
+ 7 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\pages))
+ 8 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 9 SYSTEMPATH\Boot.php(363): CodeIgniter\CodeIgniter->run()
+10 SYSTEMPATH\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+11 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+12 SYSTEMPATH\rewrite.php(44): require_once('C:\\xampp\\htdocs\\240102006\\public\\index.php')
+DEBUG - 2025-10-01 06:37:29 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+CRITICAL - 2025-10-01 06:37:29 --> ErrorException: Undefined variable $Neraca
+[Method: GET, Route: /]
+in APPPATH\Views\layout\home.php on line 36.
+ 1 APPPATH\Views\layout\home.php(36): CodeIgniter\Debug\Exceptions->errorHandler(2, 'Undefined variable $Neraca', 'C:\\xampp\\htdocs\\240102006\\app\\Views\\layout\\home.php', 36)
+ 2 SYSTEMPATH\View\View.php(226): include('C:\\xampp\\htdocs\\240102006\\app\\Views\\layout\\home.php')
+ 3 SYSTEMPATH\View\View.php(229): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 4 SYSTEMPATH\Common.php(1167): CodeIgniter\View\View->render('layout/home', [], true)
+ 5 APPPATH\Controllers\pages.php(10): view('layout/home')
+ 6 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\pages->index()
+ 7 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\pages))
+ 8 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 9 SYSTEMPATH\Boot.php(363): CodeIgniter\CodeIgniter->run()
+10 SYSTEMPATH\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+11 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+12 SYSTEMPATH\rewrite.php(44): require_once('C:\\xampp\\htdocs\\240102006\\public\\index.php')
+DEBUG - 2025-10-01 06:37:29 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+CRITICAL - 2025-10-01 06:37:29 --> ErrorException: Undefined variable $Neraca
+[Method: GET, Route: /]
+in APPPATH\Views\layout\home.php on line 36.
+ 1 APPPATH\Views\layout\home.php(36): CodeIgniter\Debug\Exceptions->errorHandler(2, 'Undefined variable $Neraca', 'C:\\xampp\\htdocs\\240102006\\app\\Views\\layout\\home.php', 36)
+ 2 SYSTEMPATH\View\View.php(226): include('C:\\xampp\\htdocs\\240102006\\app\\Views\\layout\\home.php')
+ 3 SYSTEMPATH\View\View.php(229): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 4 SYSTEMPATH\Common.php(1167): CodeIgniter\View\View->render('layout/home', [], true)
+ 5 APPPATH\Controllers\pages.php(10): view('layout/home')
+ 6 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\pages->index()
+ 7 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\pages))
+ 8 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 9 SYSTEMPATH\Boot.php(363): CodeIgniter\CodeIgniter->run()
+10 SYSTEMPATH\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+11 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+12 SYSTEMPATH\rewrite.php(44): require_once('C:\\xampp\\htdocs\\240102006\\public\\index.php')
+DEBUG - 2025-10-01 06:38:01 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+CRITICAL - 2025-10-01 06:38:01 --> ErrorException: Undefined variable $Neraca
+[Method: GET, Route: /]
+in APPPATH\Views\layout\home.php on line 36.
+ 1 APPPATH\Views\layout\home.php(36): CodeIgniter\Debug\Exceptions->errorHandler(2, 'Undefined variable $Neraca', 'C:\\xampp\\htdocs\\240102006\\app\\Views\\layout\\home.php', 36)
+ 2 SYSTEMPATH\View\View.php(226): include('C:\\xampp\\htdocs\\240102006\\app\\Views\\layout\\home.php')
+ 3 SYSTEMPATH\View\View.php(229): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 4 SYSTEMPATH\Common.php(1167): CodeIgniter\View\View->render('layout/home', [], true)
+ 5 APPPATH\Controllers\pages.php(10): view('layout/home')
+ 6 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\pages->index()
+ 7 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\pages))
+ 8 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 9 SYSTEMPATH\Boot.php(363): CodeIgniter\CodeIgniter->run()
+10 SYSTEMPATH\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+11 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+12 SYSTEMPATH\rewrite.php(44): require_once('C:\\xampp\\htdocs\\240102006\\public\\index.php')
+DEBUG - 2025-10-01 06:38:55 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+CRITICAL - 2025-10-01 06:38:55 --> ErrorException: Undefined variable $neraca
+[Method: GET, Route: /]
+in APPPATH\Views\layout\home.php on line 36.
+ 1 APPPATH\Views\layout\home.php(36): CodeIgniter\Debug\Exceptions->errorHandler(2, 'Undefined variable $neraca', 'C:\\xampp\\htdocs\\240102006\\app\\Views\\layout\\home.php', 36)
+ 2 SYSTEMPATH\View\View.php(226): include('C:\\xampp\\htdocs\\240102006\\app\\Views\\layout\\home.php')
+ 3 SYSTEMPATH\View\View.php(229): CodeIgniter\View\View->CodeIgniter\View\{closure}()
+ 4 SYSTEMPATH\Common.php(1167): CodeIgniter\View\View->render('layout/home', [], true)
+ 5 APPPATH\Controllers\pages.php(10): view('layout/home')
+ 6 SYSTEMPATH\CodeIgniter.php(933): App\Controllers\pages->index()
+ 7 SYSTEMPATH\CodeIgniter.php(507): CodeIgniter\CodeIgniter->runController(Object(App\Controllers\pages))
+ 8 SYSTEMPATH\CodeIgniter.php(354): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 9 SYSTEMPATH\Boot.php(363): CodeIgniter\CodeIgniter->run()
+10 SYSTEMPATH\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+11 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+12 SYSTEMPATH\rewrite.php(44): require_once('C:\\xampp\\htdocs\\240102006\\public\\index.php')
+DEBUG - 2025-10-01 06:40:11 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-10-01 06:41:37 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-10-01 06:41:47 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-10-01 06:42:12 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-10-01 06:43:10 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
+DEBUG - 2025-10-01 06:43:11 --> Session: Class initialized using 'CodeIgniter\Session\Handlers\FileHandler' driver.
